@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Editor</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section id="left">
+        <nav id="navbar">
+          <label for="select-img" class="btn">Select Image</label>
+          <input
+            type="file"
+            id="select-img"
+            name="select-img"
+            accept=".jpg, .jpeg, .png"
+            hidden
+          />
+          <button class="btn" id="reset-btn">Reset</button>
+          <button class="btn" id="download-btn">Download</button>
+        </nav>
+        <div id="image-cont">
+          <div class="no-img-select">
+            <i class="ri-image-line"></i>
+            <h2>No Image Selected</h2>
+          </div>
+          <div class="placeholder hide">
+            <canvas id="image-canvas"></canvas>
+          </div>
+        </div>
+      </section>
+      <section id="right">
+        <h2>Filters</h2>
+        <div id="filter-cont">
+          <div class="no-img-select">
+            <i class="ri-image-line"></i>
+            <h2>No Image Selected</h2>
+          </div>
+        </div>
+        <div id="presets-cont"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
